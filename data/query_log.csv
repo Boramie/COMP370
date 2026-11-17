@@ -1,0 +1,5 @@
+movie,query,since_utc,until_utc_exclusive,pages_collected,api_hit_total_if_returned,unique_posts_collected
+Obsession,"""Obsession"" ""Curry Barker""",2026-05-01,2026-06-15,27,680,604
+Backrooms,"""Backrooms"" ""Kane Parsons""",2026-05-15,2026-06-29,79,1958,1833
+The Odyssey,"""The Odyssey"" ""Christopher Nolan"" film",2026-07-03,2026-08-17,54,1342,1253
+Spider-Man: Brand New Day,"""Brand New Day"" ""Spider-Man""",2026-07-17,2026-08-31,576,10000,13270
