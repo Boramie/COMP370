@@ -3,12 +3,28 @@ import random
 import re
 import sys
 from pathlib import Path
+import argparse
 
 
 data_dir = Path(__file__).resolve().parent
-raw_file = data_dir / "posts_raw.csv"
-sample_file = data_dir / "obsession_200_sample.csv"
-output_file = data_dir / "obsession_200_sample_replaced.csv"
+
+parser = argparse.ArgumentParser()
+parser.add_argument("--raw", type=Path, default=data_dir / "posts_raw.csv")
+parser.add_argument(
+    "--sample",
+    type=Path,
+    default=data_dir / "obsession_200_sample_replaced.csv",
+)
+parser.add_argument("--output", type=Path)
+args = parser.parse_args()
+
+raw_file = args.raw if args.raw.is_absolute() else data_dir / args.raw
+sample_file = args.sample if args.sample.is_absolute() else data_dir / args.sample
+output_file = (
+    args.output if args.output and args.output.is_absolute()
+    else data_dir / args.output if args.output
+    else sample_file.with_name(f"{sample_file.stem}_v2.csv")
+)
 random_seed = 3702027
 
 FILM_FINGERPRINTS = ["one wish willow", "#obsessionmovie", "obsessionmovie"]
