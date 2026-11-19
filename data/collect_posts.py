@@ -101,6 +101,8 @@ for movie, query, since, until in MOVIES:
                 "created_at": getattr(record, "created_at", ""),
                 "author": getattr(view.author, "handle", ""),
                 "raw_text": getattr(record, "text", ""),
+                "include": "",
+                "exclusion_reason": "",
             }
 
         log_entry["pages_collected"] = pages
