@@ -1,0 +1,32 @@
+You are helping characterize a topic category from a qualitative coding of social media posts.
+
+The posts below are from Bluesky and discuss four movies released in mid-2026 (Obsession, Backrooms, Spider-Man: Brand New Day, The Odyssey). Human annotators assigned every post below to the topic "Plot & Characters" (PLOT), defined as:
+"Posts discussing the movie's narrative, specific scenes, fictional characters, character motivations, or story outcomes."
+
+Write a representative summary of this category in 3-4 sentences: what posts in it typically talk about, the common kinds of content, and how it shows up for the different movies. Base the summary only on the posts provided and do not invent details.
+
+Posts (24):
+- [Obsession] [MILD SPOILER FOR OBSESSION] - - - - - - - - - - - - - - - - - In the 'I feel like you don't love me the way I do' scene, do you think director Curry Barker and star Inde Navarette based Nikki's forced, guttural cry on this scene from Salad Fingers creator David Firth's series Spoilsbury Toast Boy?
+- [Obsession] I waited to listen to this until I saw Obsession. Hearing Curry Barker say he couldn't believe his movie's plot had never been done before is Scared Shrekless erasure and I won't stand for it.
+- [Obsession] Someone ask Curry Barker what would have happened in OBSESSION if the dude tried to wish for infinite wishes.
+- [Obsession] I LOL'd at Curry Barker saying "Obsession" lady's life is ruined and she's going to jail when someone asked what happened to her next.
+- [Obsession] Obsession (2025) Dir. Curry Barker
+- [Obsession] Andy Richter tells us how ‘OBSESSION’ is different from other monkey’s paw stories. “You can’t make a wish in a movie without getting fucked... to want someone to love you more than anyone else is hard. [Curry Barker] really takes that and lays it out in a logical way.”
+- [The Odyssey] www.gamesradar.com/entertainmen... I call BS! The OG ending in chapter 24 had the Gods stepping in to make peace between Odysseus and the fathers of the suitors he slaughtered. By omitting the Gods in the film, including Athena, the OG ending wouldn't worked. T hanged the maids in chapter 22.
+- [Spider-Man: Brand New Day] spider man brand new day features the world's first nude spider scene
+- [The Odyssey] The Odyssey directed by Christopher Nolan feels both too long and not long enough. It's very "film for the sake of film." It's good, great even, but it's doing its own thing more than it is retelling the Odyssey as we know it. Queer Representation: 20 years adrift? Yeah those guys banged off camera.
+- [Spider-Man: Brand New Day] Spider-Man Brand New Day was good, but it had one of the biggest "Nah, never mind"-style droppings of a major plot point I have ever seen in film.
+- [Spider-Man: Brand New Day] No spoilers: for those who saw Spider-Man: Brand New Day, here are photos I took of the north end of Roosevelt Island about 2 years ago.
+- [Spider-Man: Brand New Day] So the handshake at the end of Spider-Man: Brand New Day didn’t trigger a memory because of muscle memory or Jean Grey. It simply reawakened the magic from Ned’s own spell, allowing him to remember Peter again.
+- [The Odyssey] "I had the sense that Christopher Nolan was trying to pack everything in while missing themes that were essential to the poem.” The translator of the version of the Odyssey that Nolan used for his adaptation lol apnews.com/article/odys…
+- [Backrooms] backrooms spoiler / hmm... i see ppl on like reddit complaining that the movie deviates from the lore of the shortfilms cuz like the entities look diff but... since it's kane parsons in charge of both and he's said the movie is a continuation of the short films how can it deviate..
+- [Spider-Man: Brand New Day] Something significant about the issue I’m reading is that it includes the development and first use of the spider-tracer, which is basically the starting point that leads to Pete deploying all surveillance cameras like a lil techno fascist in BRAND NEW DAY.
+- [Spider-Man: Brand New Day] 14. Spider-Man: Brand New Day I saw this movie with my family for my mom's birthday, & they seemed enjoyed it, I however felt kinda split. It’s not terrible, but I felt the story was kind of predictable & the acting was good with one stealing it for me(can’t say cause spoilers), but yeah, it’s ok.
+- [Spider-Man: Brand New Day] Considering where Spider-Man: Brand New Day is heading, and how it's leading into Secret Wars, I'm thinking the next movie would bring in the Symbiote to the MCU. Hoping they go classic with it instead of the "Addiction" angle that has already failed twice. Also, bring Felicia into it, you cowards.
+- [The Odyssey] Wilson criticized Nolan’s adaptation for lacking “psychological, emotional, political and ethical depth.” The author, who is also a professor of classical studies at the University of Pennsylvania, added that Nolan’s “The Odyssey” has “nothing convincing to say.” variety.com/2026/film/ne...
+- [Spider-Man: Brand New Day] Saw Spider-Man: Brand New Day & it was amazing. Lotta fun( particularly the homages to famous covers in the opening sequence) & it had a great plot twist on the nature of the protagonists( super excellent reason why Sadie Sink's role was so closely guarded).
+- [Spider-Man: Brand New Day] Honestly I felt the boob shot in Spider-Man Brand New Day was tasteful
+- [The Odyssey] A common criticism of The Odyssey the film is the absence of the gods from the epic. But I submit a god is very much present throughout the 172 minutes. It's neither Zeus nor Poseidon, but rather Christopher Nolan. And what the film makes clear is that, as an intellectual, he is a minor deity.
+- [Spider-Man: Brand New Day] Spider-Man: Brand New Day, is fine. I think it's probably the most successful at being a Spider-Man film of all the attempts. I might take some small issue with the overlap with X-Men but that's going to be generally a thing so I'd better get over it. The overlap with The Punisher is a positive.
+- [Spider-Man: Brand New Day] You can "spoil" Spider-Man Brand New Day,its fine
+- [Spider-Man: Brand New Day] Spider-Man is back... and he's still processing everything. Brand New Day moves Peter Parker into adulthood, but piles on even more melancholy while juggling Punisher, Hulk, Yelena, and plenty of MCU setup. bookandfilmglobe.com/film/spider-... #SpiderMan #Marvel #MCU #Film

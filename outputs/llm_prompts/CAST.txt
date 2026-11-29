@@ -1,0 +1,23 @@
+You are helping characterize a topic category from a qualitative coding of social media posts.
+
+The posts below are from Bluesky and discuss four movies released in mid-2026 (Obsession, Backrooms, Spider-Man: Brand New Day, The Odyssey). Human annotators assigned every post below to the topic "Cast" (CAST), defined as:
+"Posts primarily discussing actors, casting decisions, acting performances, or recognition of individual performers."
+
+Write a representative summary of this category in 3-4 sentences: what posts in it typically talk about, the common kinds of content, and how it shows up for the different movies. Base the summary only on the posts provided and do not invent details.
+
+Posts (15):
+- [Obsession] Curry Barker has made a perfect #film. Start to finish. Obsession is perfectly shot, written, acted, and edited. Michael Johnston and, especially, Inde Navarrette give two of the most impressive performances of the year. It’s just as long as it needs to be.
+- [Obsession] 'Obsession' was crazy good. Inde Navarette gives it her all in a 0 to 100 and back to 0 performance. Just, wow! Curry Barker made a remarkably weird, insane and taut freak out here. A batshit date movie for a batshit era.
+- [Obsession] Inde Navarrette better be in the damn Oscar conversation! boxd.it/esUotH
+- [Obsession] Saw obsession today. It is gonna be one of the defining films for director curry barker and creates a new horror icon in indie navarette. The way she portrays Nikki is incredible, especially in the first few moments of the one wish willow taking over her mind.
+- [Obsession] OMG! I just watched #Obsession. Director Curry Barker has unleashed a horrifying fairy tale that’s both frightening and fiendishly funny. Inde Navarrette gives a phenomenal performance, transforming from a sweet young woman into a chaotic force of nature. Pure nightmare fuel.
+- [Obsession] Writer-Director Curry Barker Spins A Disturbing, Sadistically Violent Tale Of One's Own Obsession With Needing To Be Loved, With Inde Navarette Delivering A Great, Star-Making Performance
+- [Obsession] FINALLY able to watch Obsession, and it is SO FUCKING GOOD, HOLY SHIT The way Curry Barker uses lighting/shadow as a visual storytelling device is fantastic and the acting (especially for Nikki) is top-notch Seriously, just Inde Navarrette the Oscar right goddamn now, man ?????
+- [The Odyssey] So if Robert Pattinson Is Antinous how come Agamemnon is Batman? #theodyssey
+- [The Odyssey] I've only seen one Christopher Nolan film I didn't like, and it wasn't The Odyssey. It was Interstellar, and I even saw it on 70mm at the former Cinerama. But Matt Damon was my favorite part of it, though his appearance was considered a spoiler at the time. Glad he finally got his own Nolan lead.
+- [The Odyssey] Matt Damon was 'pushed to the limit' while filming 'The Odyssey,' details grueling physical discomforts www.yahoo.com/entertainmen...
+- [Spider-Man: Brand New Day] 1️⃣ ONE 🎞️ FRAME 🔙 🕷️ With SPIDER-MAN: BRAND NEW DAY out this week, we're asking you which actor has played your favourite Spidey over the years… 🎬 Comment below and Mark will pick his winner on the show ⤵️
+- [The Odyssey] The epic starring Matt Damon, Anne Hathaway, Tom Holland, Lupita Nyong'o, Elliot Page and more, arrives in theaters July 17.
+- [Spider-Man: Brand New Day] Billy Clements reveals that many well-known actors were cut from ‘SPIDER-MAN: BRAND NEW DAY’ (via billyclements_ | IG)
+- [Spider-Man: Brand New Day] It's going to be a sad day when Tom Holland finally passes the torch to Spider-Man. He's been my favorite and Brand New Day has only reinforced that 😭 #SpiderMan #BrandNewDay #Marvel
+- [Spider-Man: Brand New Day] Marisa Tomei and Tom Holland at the UK premiere of ‘SPIDER-MAN: BRAND NEW DAY.’
